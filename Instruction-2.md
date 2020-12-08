@@ -1,0 +1,2 @@
+Dear College Leaders / Coordinators, Mission 2.5 + (NAAC) herewith disseminate CLUSTER 3, 4 & 5 along with Specific Data Templates and Instructions.
+Please do the needful within the specific TIME LINE mention for each Metric
